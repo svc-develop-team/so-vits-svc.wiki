@@ -1,10 +1,12 @@
-## Recommended environment
+## Recommended environment / 推荐的环境
 
-**python version: `3.8`|`3.9`**
+* **python version: `3.8`|`3.9`**
 
-## Previous problems and solutions in [issues](https://github.com/svc-develop-team/so-vits-svc/issues)
+## Previous problems and solutions in [issues](https://github.com/svc-develop-team/so-vits-svc/issues) / 在[issues](https://github.com/svc-develop-team/so-vits-svc/issues)中出现过的问题和解决方案
 
 **Here are some problems that occurred in the previous issues. Due to the updating of dependency packages, these contents have certain timeliness.**
+
+**这里是一些在issues中被提出过的问题，因为依赖的更新，这些内容具有一定的时效性**
 
 <br>
 
@@ -12,9 +14,11 @@
 
 This error is due to the `n_speaker` parameter in `config.json` does not match the actual number of speakers.
 
+这个错误是由于`config.json`中的`n_speaker`参数与实际说话人的数量对不上导致的
+
 * **[Solution: ](https://github.com/svc-develop-team/so-vits-svc/issues/72#issuecomment-1479493252)**
 
-1. Set the `n_speaker` parameter in `config.json` to `1` , and so on if there is another number.
+1. Set the `n_speaker` parameter in `config.json` to `1` , and so on if there is another number. <br>把`config`里的`n_speaker`改成`1`，如果是其他数字则以此类推
 
 <br>
 
@@ -47,7 +51,7 @@ ImportError: numpy.core.multiarray failed to import
 ```
 
 * **[Solution: ](https://github.com/svc-develop-team/so-vits-svc/issues/57#issuecomment-1481100287)**
- 
+
 1. `pip install numpy==1.23.5`
 2. `pip install -U scipy librosa numba`
 3. `pip install numpy==1.23.5` if numpy is overwrote
