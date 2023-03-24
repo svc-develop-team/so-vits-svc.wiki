@@ -1,22 +1,18 @@
-## Recommended environment / 推荐的环境
+## Recommended environment <br>推荐的环境
 
 * **python version: `3.8`|`3.9`**
 
 * **pip source: `https://pypi.org`(default)**
 
-## Previous problems and solutions in [issues](https://github.com/svc-develop-team/so-vits-svc/issues) / 在[issues](https://github.com/svc-develop-team/so-vits-svc/issues)中出现过的问题和解决方案
+## Previous problems and solutions in [issues](https://github.com/svc-develop-team/so-vits-svc/issues) <br>在[issues](https://github.com/svc-develop-team/so-vits-svc/issues)中出现过的问题和解决方案
 
-**Here are some problems that occurred in the previous issues. Due to the updating of dependency packages, these contents have certain timeliness.**
-
-**这里是一些在issues中被提出过的问题，因为依赖的更新，这些内容具有一定的时效性**
+**Here are some problems that occurred in the previous issues. Due to the updating of dependency packages, these contents have certain timeliness. <br>这里是一些在issues中被提出过的问题，因为依赖的更新，这些内容具有一定的时效性**
 
 <br>
 
 ### [`RuntimeError: output with shape[1,256] doesn't match the broadcast shape[200,256]`](https://github.com/svc-develop-team/so-vits-svc/issues/72#issue-1635667413)
 
-This error is due to the `n_speaker` parameter in `config.json` does not match the actual number of speakers.
-
-这个错误是由于`config.json`中的`n_speaker`参数与实际说话人的数量对不上导致的
+This error is due to the `n_speaker` parameter in `config.json` does not match the actual number of speakers. <br>这个错误是由于`config.json`中的`n_speaker`参数与实际说话人的数量对不上导致的
 
 * **[Solution: ](https://github.com/svc-develop-team/so-vits-svc/issues/72#issuecomment-1479493252)**
 
