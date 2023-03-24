@@ -46,7 +46,7 @@ File "init.pxd", line 945, in numpy.import_array
 ImportError: numpy.core.multiarray failed to import
 ```
 
-* **[Solution: ](https://github.com/svc-develop-team/so-vits-svc/issues/57#issuecomment-1481100287) **
+* **[Solution: ](https://github.com/svc-develop-team/so-vits-svc/issues/57#issuecomment-1481100287)**
  
 1. `pip install numpy==1.23.5`
 2. `pip install -U scipy librosa numba`
