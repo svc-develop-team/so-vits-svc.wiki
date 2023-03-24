@@ -1,10 +1,10 @@
 ## Recommended environment
 
-#### python version: `3.8`|`3.9`
+**python version: `3.8`|`3.9`**
 
 ## Previous problems and solutions in [issues](https://github.com/svc-develop-team/so-vits-svc/issues)
 
-#### Here are some problems that occurred in the previous issues. Due to the updating of dependency packages, these contents have certain timeliness.
+**Here are some problems that occurred in the previous issues. Due to the updating of dependency packages, these contents have certain timeliness.**
 
 <br>
 
@@ -12,7 +12,7 @@
 
 This error is due to the `n_speaker` parameter in `config.json` does not match the actual number of speakers.
 
-* #### [Solution: ](https://github.com/svc-develop-team/so-vits-svc/issues/72#issuecomment-1479493252)
+* **[Solution: ](https://github.com/svc-develop-team/so-vits-svc/issues/72#issuecomment-1479493252)**
 
 1. Set the `n_speaker` parameter in `config.json` to `1` , and so on if there is another number.
 
@@ -46,7 +46,7 @@ File "init.pxd", line 945, in numpy.import_array
 ImportError: numpy.core.multiarray failed to import
 ```
 
-* #### [Solution: ](https://github.com/svc-develop-team/so-vits-svc/issues/57#issuecomment-1481100287) 
+* **[Solution: ](https://github.com/svc-develop-team/so-vits-svc/issues/57#issuecomment-1481100287) **
  
 1. `pip install numpy==1.23.5`
 2. `pip install -U scipy librosa numba`
