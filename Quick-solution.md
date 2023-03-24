@@ -2,6 +2,8 @@
 
 * **python version: `3.8`|`3.9`**
 
+* **pip source: `https://pypi.org`(default)**
+
 ## Previous problems and solutions in [issues](https://github.com/svc-develop-team/so-vits-svc/issues) / 在[issues](https://github.com/svc-develop-team/so-vits-svc/issues)中出现过的问题和解决方案
 
 **Here are some problems that occurred in the previous issues. Due to the updating of dependency packages, these contents have certain timeliness.**
