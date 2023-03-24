@@ -18,7 +18,7 @@ This error is due to the `n_speaker` parameter in `config.json` does not match t
 
 * **[Solution: ](https://github.com/svc-develop-team/so-vits-svc/issues/72#issuecomment-1479493252)**
 
-1. Set the `n_speaker` parameter in `config.json` to `1` , and so on if there is another number. <br>把`config`里的`n_speaker`改成`1`，如果是其他数字则以此类推
+1. Set the `n_speaker` parameter in `config.json` to `1` , and so on if there is another number. <br>把`config.json`里的`n_speaker`改成`1`，如果是其他数字则以此类推
 
 <br>
 
