@@ -1,8 +1,8 @@
-* ### ModuleNotFoundError: No module named '_whatever anything_'
+* ### ModuleNotFoundError: No module named '_WhateverAnything_'
 
 + Solution: 
 
-  + Execute `pip install <whatever> <anything>`<br>执行`pip install <缺失的依赖名> <多个包用空格分隔>`
+  + Execute `pip install <WhateverAnything> <MultiplePackagesUseSpacesToSeparate>`<br>执行`pip install <缺失的依赖名> <多个包用空格分隔>`
 
 <br>
 
