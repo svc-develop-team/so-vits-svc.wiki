@@ -17,10 +17,9 @@ in `config.json`. The `config.json` in your preprocessed dataset saved previousl
 
 + [Solution: ](https://github.com/svc-develop-team/so-vits-svc/issues/122#issuecomment-1499979788)
 
-Update your `config.json` by executing `python preprocess_flist_config.py`. Note: It will also generate a new `filelist/train.txt`<br>
-执行`python preprocess_flist_config.py`来更新`config.json`。注意：此操作会同时生成一个新的`filelist/train.txt`
+  + Update your `config.json` by executing `python preprocess_flist_config.py`. Note: It will also generate a new `filelist/train.txt`<br>执行`python preprocess_flist_config.py`来更新`config.json`。注意：此操作会同时生成一个新的`filelist/train.txt`
 
-So it is more recommended to add a `all_in_mem` parameter in `config.json` manually.<br>所以更建议手动添加一个`all_in_mem`参数到`config.json`
+  + So it is more recommended to add a `all_in_mem` parameter in `config.json` manually.<br>所以更建议手动添加一个`all_in_mem`参数到`config.json`
 
 ```diff
     "port": "8001",
@@ -32,17 +31,17 @@ So it is more recommended to add a `all_in_mem` parameter in `config.json` manua
 
 <br>
 
-### [RuntimeError: output with shape[1,256] doesn't match the broadcast shape[200,256]](https://github.com/svc-develop-team/so-vits-svc/issues/72#issue-1635667413)
+* ### [RuntimeError: output with shape[1,256] doesn't match the broadcast shape[200,256]](https://github.com/svc-develop-team/so-vits-svc/issues/72#issue-1635667413)
 
 This error is due to the `n_speaker` parameter in `config.json` does not match the actual number of speakers. <br>这个错误是`config.json`中的`n_speaker`参数与实际说话人的数量对不上而导致的
 
 + [Solution: ](https://github.com/svc-develop-team/so-vits-svc/issues/72#issuecomment-1479493252)
 
-1. Set the `n_speaker` parameter in `config.json` to `1` , and so on if there is another number. <br>把`config.json`里的`n_speaker`改成`1`，如果是其他数字则以此类推
+  + Set the `n_speaker` parameter in `config.json` to `1` , and so on if there is another number. <br>把`config.json`里的`n_speaker`改成`1`，如果是其他数字则以此类推
 
 <br>
 
-### [ImportError: numpy.core.multiarray failed to import](https://github.com/svc-develop-team/so-vits-svc/issues/57#issuecomment-1480790448)
+* ### [ImportError: numpy.core.multiarray failed to import](https://github.com/svc-develop-team/so-vits-svc/issues/57#issuecomment-1480790448)
 
 ```python
 Process Process-1:
@@ -72,8 +71,8 @@ ImportError: numpy.core.multiarray failed to import
 
 + [Solution: ](https://github.com/svc-develop-team/so-vits-svc/issues/57#issuecomment-1481100287)
 
-1. `pip install numpy==1.23.5`
-2. `pip install -U scipy librosa numba`
-3. `pip install numpy==1.23.5` if numpy is overwrote
+  + `pip install numpy==1.23.5`
+  + `pip install -U scipy librosa numba`
+  + `pip install numpy==1.23.5` if numpy is overwrote
 
 <br>
