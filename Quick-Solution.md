@@ -31,6 +31,35 @@ in `config.json`. The `config.json` in your preprocessed dataset saved previousl
 
 <br>
 
+* ### [RuntimeError: istft requires a complex-valued input tensor matching the output from stft with return_complex=True.](https://github.com/svc-develop-team/so-vits-svc/issues/109)
+
+```python
+Traceback (most recent call last):
+  File "train.py", line 435, in <module>
+    main()
+  File "train.py", line 59, in main
+    cpurun(0, 1, hps)
+  File "train.py", line 174, in cpurun
+    train_and_evaluate(rank, epoch, hps, [net_g, net_d], [optim_g, optim_d], [scheduler_g, scheduler_d],
+  File "train.py", line 219, in train_and_evaluate
+    pred_lf0, loss_f0, norm_f0 = net_g(c, c_lengths, f0,uv, mel, mel_lengths, spk_id=spkid)
+  File "C:\Users\29099\.conda\envs\vits4.0v2\lib\site-packages\torch\nn\modules\module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "G:\so-vits-svc\models.py", line 985, in forward
+    noise_x = self.dec_noise(p_z, y_mask)
+  File "C:\Users\29099\.conda\envs\vits4.0v2\lib\site-packages\torch\nn\modules\module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "G:\so-vits-svc\models.py", line 621, in forward
+    istft_x = torch.istft(spec, self.fft_size, self.hop_size, self.win_size, self.window.to(amp), False,
+RuntimeError: istft requires a complex-valued input tensor matching the output from stft with return_complex=True.
+```
+
++ [Solution: ](https://github.com/svc-develop-team/so-vits-svc/issues/109#issuecomment-1491892085)
+
+  + Try not to use `pytorch 2.0`. <br>尝试不使用`pytorch 2.0`
+
+<br>
+
 * ### [RuntimeError: output with shape[1,256] doesn't match the broadcast shape[200,256]](https://github.com/svc-develop-team/so-vits-svc/issues/72#issue-1635667413)
 
 This error is due to the `n_speaker` parameter in `config.json` does not match the actual number of speakers. <br>这个错误是`config.json`中的`n_speaker`参数与实际说话人的数量对不上而导致的
