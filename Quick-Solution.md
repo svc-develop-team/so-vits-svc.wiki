@@ -23,7 +23,8 @@ in `config.json`. The `config.json` in your preprocessed dataset saved previousl
 
 ```diff
     "port": "8001",
-    "keep_ckpts": 3,
+-   "keep_ckpts": 3
++   "keep_ckpts": 3,
 +   "all_in_mem": false
   },
   "data": {
