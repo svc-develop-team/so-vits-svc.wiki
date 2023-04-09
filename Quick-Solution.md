@@ -61,13 +61,17 @@ RuntimeError: istft requires a complex-valued input tensor matching the output f
 
 <br>
 
-* ### [RuntimeError: output with shape[1,256] doesn't match the broadcast shape[200,256]](https://github.com/svc-develop-team/so-vits-svc/issues/72#issue-1635667413)
+* ### [RuntimeError: output with shape[1,256] doesn't match the broadcast shape[200,256]](https://github.com/svc-develop-team/so-vits-svc/issues/72)<br>[RuntimeError: output with shape[1,256] doesn't match the broadcast shape[2,256]](https://github.com/svc-develop-team/so-vits-svc/issues/96)
 
-This error is due to the `n_speaker` in `config.json` does not match the actual number of speakers. <br>这个错误是`config.json`中的`n_speaker`参数与实际说话人的数量对不上而导致的
+This error is due to the `n_speaker` in `config.json` does not match the actual number of speaker embidding weight in models(G_0.pth, D_0.pth). <br>这个错误是`config.json`中的`n_speaker`与模型中说话人的数量对不上而导致的
+
+<br>这很可能是因为你正在使用一份被别人使用过的模型来训练
 
 + [Solution: ](https://github.com/svc-develop-team/so-vits-svc/issues/72#issuecomment-1479493252)
 
-  + Set the `n_speaker` in `config.json` to `1` , and so on if there is another number. <br>把`config.json`里的`n_speaker`改成`1`，如果是其他数字则以此类推
+  + output with shape[*,256] doesn't match the broadcast shape[200,256]<br>Set the `n_speaker` in `config.json` to `200` , and so on if there is another number. <br>把`config.json`里的`n_speaker`改成`200`，如果是其他数字则以此类推
+
+  + output with shape[*,256] doesn't match the broadcast shape[2,256]<br>Set the `n_speaker` in `config.json` to `2` , and so on if there is another number. <br>把`config.json`里的`n_speaker`改成`2`，如果是其他数字则以此类推
 
 <br>
 
