@@ -8,7 +8,7 @@
 
 **Here are some problems that occurred in the previous issues. Due to the updating of dependency packages and code, these contents have certain timeliness. <br>这里是一些在issues中被提出过的问题，因为依赖与代码的更新，这些内容具有一定的时效性**
 
-<br>
+<br><br>
 
 * ### [AttributeError: 'HParams' object has no attribute 'all_in_mem'](https://github.com/svc-develop-team/so-vits-svc/issues/122#issuecomment-1497509237)
 
@@ -30,7 +30,23 @@ in `config.json`. The `config.json` in your preprocessed dataset saved previousl
   "data": {
 ```
 
-<br>
+<br><br>
+
+* ### [RuntimeError: output with shape[1,256] doesn't match the broadcast shape[200,256]](https://github.com/svc-develop-team/so-vits-svc/issues/72)<br>[RuntimeError: output with shape[1,256] doesn't match the broadcast shape[2,256]](https://github.com/svc-develop-team/so-vits-svc/issues/96)
+
+This error is due to the `n_speaker` in `config.json` does not match the actual number of speaker embidding weight in models(G_0.pth, D_0.pth). <br>这个错误是`config.json`中的`n_speaker`与模型中说话人的数量对不上而导致的
+
+This is likely because you are training with a model that has been used by others.<br>这很可能是因为你正在使用一份被别人使用过的模型来训练
+
++ [Solution: ](https://github.com/svc-develop-team/so-vits-svc/issues/72#issuecomment-1479493252)
+
+  + **output with shape[*,256] doesn't match the broadcast shape[200,256]**
+    + Set the `n_speaker` in `config.json` to `200` , and so on if there is another number. <br>把`config.json`里的`n_speaker`改成`200`，如果是其他数字则以此类推
+
+  + **output with shape[*,256] doesn't match the broadcast shape[2,256]**
+    + Set the `n_speaker` in `config.json` to `2` , and so on if there is another number. <br>把`config.json`里的`n_speaker`改成`2`，如果是其他数字则以此类推
+
+<br><br>
 
 * ### [RuntimeError: istft requires a complex-valued input tensor matching the output from stft with return_complex=True.](https://github.com/svc-develop-team/so-vits-svc/issues/109)
 
@@ -59,21 +75,7 @@ RuntimeError: istft requires a complex-valued input tensor matching the output f
 
   + Try not to use `pytorch 2.0`. <br>尝试不使用`pytorch 2.0`
 
-<br>
-
-* ### [RuntimeError: output with shape[1,256] doesn't match the broadcast shape[200,256]](https://github.com/svc-develop-team/so-vits-svc/issues/72)<br>[RuntimeError: output with shape[1,256] doesn't match the broadcast shape[2,256]](https://github.com/svc-develop-team/so-vits-svc/issues/96)
-
-This error is due to the `n_speaker` in `config.json` does not match the actual number of speaker embidding weight in models(G_0.pth, D_0.pth). <br>这个错误是`config.json`中的`n_speaker`与模型中说话人的数量对不上而导致的
-
-<br>这很可能是因为你正在使用一份被别人使用过的模型来训练
-
-+ [Solution: ](https://github.com/svc-develop-team/so-vits-svc/issues/72#issuecomment-1479493252)
-
-  + output with shape[*,256] doesn't match the broadcast shape[200,256]<br>Set the `n_speaker` in `config.json` to `200` , and so on if there is another number. <br>把`config.json`里的`n_speaker`改成`200`，如果是其他数字则以此类推
-
-  + output with shape[*,256] doesn't match the broadcast shape[2,256]<br>Set the `n_speaker` in `config.json` to `2` , and so on if there is another number. <br>把`config.json`里的`n_speaker`改成`2`，如果是其他数字则以此类推
-
-<br>
+<br><br>
 
 * ### [ImportError: numpy.core.multiarray failed to import](https://github.com/svc-develop-team/so-vits-svc/issues/57#issuecomment-1480790448)
 
@@ -109,4 +111,4 @@ ImportError: numpy.core.multiarray failed to import
   + `pip install -U scipy librosa numba`
   + `pip install numpy==1.23.5` if numpy is overwrote
 
-<br>
+<br><br>
