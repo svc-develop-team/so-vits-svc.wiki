@@ -12,6 +12,8 @@
 
   + Slice your audio files whether you're infering or training.<br>对音频文件切片分段，无论是在推理还是训练
 
+  + If you are using `webUI.py` you may need to restart it due to memory management of gradio or torch.<br>如果使用`webUI.py`则可能还需要重启一遍，因为gradio或torch的内存管理问题
+
 <br>
 
 * ### Why my GPU utilization is so low
