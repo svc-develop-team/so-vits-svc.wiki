@@ -2,7 +2,7 @@
 
 + Solution: 
 
-  + `pip install whatever anything and multiple packages is ok`
+  + Execute `pip install <whatever anything and multiple packages is ok>`
 
 <br>
 
