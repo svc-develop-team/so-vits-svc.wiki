@@ -13,13 +13,13 @@
 * ### [AttributeError: 'HParams' object has no attribute 'all_in_mem'](https://github.com/svc-develop-team/so-vits-svc/issues/122#issuecomment-1497509237)
 
 This error is due to [an update that add a new feature](https://github.com/svc-develop-team/so-vits-svc/pull/117), which is controled by `all_in_mem` 
-in `config.json`. The `config.json` in your preprocessed dataset saved previously did not include this parameter.<br>这个错误是由于添加了一个新功能，且由`config.json`中的`all_in_mem`参数来控制，之前保存的预处理完的数据集中的`config.json`没有包含这个参数。
+in `config.json`. The `config.json` in your preprocessed dataset saved previously did not include this key.<br>这个错误是由于添加了一个新功能，且由`config.json`中的`all_in_mem`来控制，之前保存的预处理完的数据集中的`config.json`没有包含这个键。
 
 + [Solution: ](https://github.com/svc-develop-team/so-vits-svc/issues/122#issuecomment-1499979788)
 
   + Update your `config.json` by executing `python preprocess_flist_config.py`. Note: It will also generate a new `filelist/train.txt`<br>执行`python preprocess_flist_config.py`来更新`config.json`。注意：此操作会同时生成一个新的`filelist/train.txt`
 
-  + So it is more recommended to add a `all_in_mem` parameter in `config.json` manually.<br>所以更建议手动添加一个`all_in_mem`参数到`config.json`
+  + So it is more recommended to add a `all_in_mem` in `config.json` manually.<br>所以更建议手动添加一个`all_in_mem`到`config.json`
 
 ```diff
     "port": "8001",
@@ -63,11 +63,11 @@ RuntimeError: istft requires a complex-valued input tensor matching the output f
 
 * ### [RuntimeError: output with shape[1,256] doesn't match the broadcast shape[200,256]](https://github.com/svc-develop-team/so-vits-svc/issues/72#issue-1635667413)
 
-This error is due to the `n_speaker` parameter in `config.json` does not match the actual number of speakers. <br>这个错误是`config.json`中的`n_speaker`参数与实际说话人的数量对不上而导致的
+This error is due to the `n_speaker` in `config.json` does not match the actual number of speakers. <br>这个错误是`config.json`中的`n_speaker`参数与实际说话人的数量对不上而导致的
 
 + [Solution: ](https://github.com/svc-develop-team/so-vits-svc/issues/72#issuecomment-1479493252)
 
-  + Set the `n_speaker` parameter in `config.json` to `1` , and so on if there is another number. <br>把`config.json`里的`n_speaker`改成`1`，如果是其他数字则以此类推
+  + Set the `n_speaker` in `config.json` to `1` , and so on if there is another number. <br>把`config.json`里的`n_speaker`改成`1`，如果是其他数字则以此类推
 
 <br>
 
